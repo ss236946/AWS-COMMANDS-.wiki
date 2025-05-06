@@ -15,3 +15,12 @@ aws s3 cp "s3://hccompanies/HCComp4 (Main Plant Middle)/" ./downloads/ \
   --recursive \
   --exclude "*" \
   --include "Regal PTS_HCComp4 (Main Plant Middle)_Hourly_20250506*"
+
+
+
+
+
+aws s3 cp "s3://ingalls1/Ingalls #1 (North)/" ./downloads/ \
+  --recursive \
+  --exclude "*" \
+  --include "Regal PTS_Ingalls #1 (North)_Hourly_20250506*"
