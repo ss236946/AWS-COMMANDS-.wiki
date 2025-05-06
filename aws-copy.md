@@ -24,3 +24,18 @@ aws s3 cp "s3://ingalls1/Ingalls #1 (North)/" ./downloads/ \
   --recursive \
   --exclude "*" \
   --include "Regal PTS_Ingalls #1 (North)_Hourly_20250506*"
+
+
+
+aws s3 cp "s3://ingalls1/Ingalls #2 (Blast Hall)/" ./downloads/ \
+  --recursive \
+  --exclude "*" \
+  --include "Regal PTS_Ingalls #2 (Blast Hall)_Hourly_20250506*"
+
+
+
+aws s3 cp "s3://ingalls1/Ingalls #3 (West)/" ./downloads/ \
+  --recursive \
+  --exclude "*" \
+  --include "Regal PTS_Ingalls #3 (West)_Hourly_20250506*"
+
