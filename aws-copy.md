@@ -39,3 +39,16 @@ aws s3 cp "s3://ingalls1/Ingalls #3 (West)/" ./downloads/ \
   --exclude "*" \
   --include "Regal PTS_Ingalls #3 (West)_Hourly_20250506*"
 
+
+aws s3 cp "s3://ingalls1/Ingalls #4 (Central)/" ./downloads/ \
+  --recursive \
+  --exclude "*" \
+  --include "Regal PTS_Ingalls #4 (Central)_Hourly_20250506*"
+
+
+
+
+aws s3 cp "s3://ingalls1/Ingalls #5 (South)/" ./downloads/ \
+  --recursive \
+  --exclude "*" \
+  --include "Regal PTS_Ingalls #5 (South)_Hourly_20250506*"
