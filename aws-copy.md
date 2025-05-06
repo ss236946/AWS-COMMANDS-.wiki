@@ -1,7 +1,7 @@
 Welcome to the AWS-COMMANDS- wiki!
 
 
-aws s3 cp "s3://hccompanies/HC Companies 3 (Front Office)/" ./downloads \
+aws s3 cp "s3://hccompanies-3/HC Companies 3 (Front Office)/" ./downloads \
   --recursive \
   --exclude "*" \
   --include "Regal PTS_HC Companies 3 (Front Office)_Hourly_20250506*"
