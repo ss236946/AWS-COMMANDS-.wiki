@@ -2,7 +2,13 @@ Welcome to the AWS-COMMANDS- wiki!
 aws s3 cp "s3://hccompanies/HCCompanies (Main Plant)/" ./downloads \
   --recursive \
   --exclude "*" \
-  --include "Regal PTS_HCCompanies (Main Plant)_Hourly_20250504*"
+  --include "Regal PTS_HCCompanies (Main Plant)_Hourly_20250506*"
+
+
+aws s3 cp "s3://hccompanies-1/HCCompanies2 (Satellite Plant)/" ./downloads \
+  --recursive \
+  --exclude "*" \
+  --include "Regal PTS_HCCompanies2 (Satellite Plant)_Hourly_20250506*"
 
 aws s3 cp "s3://hccompanies-3/HC Companies 3 (Front Office)/" ./downloads \
   --recursive \
